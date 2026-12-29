@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nastyyyyyyyyy/classeur-maj/releases/latest/download/Classeur-Installation.exe"><img src="images/telecharger.svg" height="52" alt="Télécharger pour Windows"></a>
+  <a href="https://github.com/itsKobzzz/Classeur-Claude-CLI/releases/latest/download/Classeur-Installation.exe"><img src="images/telecharger.svg" height="52" alt="Télécharger pour Windows"></a>
 </p>
 
 <p align="center">
-  Windows 10 ou 11, 64 bits. <a href="https://github.com/Nastyyyyyyyyy/classeur-maj/releases/latest">Voir les nouveautés</a>
+  Windows 10 ou 11, 64 bits. <a href="https://github.com/itsKobzzz/Classeur-Claude-CLI/releases/latest">Voir les nouveautés</a>
 </p>
 
 Classeur range tes fenêtres Claude Code au même endroit. Chaque Claude a sa page, tu vois d’un coup d’œil qui travaille, qui a fini et qui attend ta réponse.
@@ -57,7 +57,7 @@ Pose-le où tu veux, il te dit où en sont tes Claude même quand Classeur est c
 ## Installer
 
 1. Installe [Claude Code](https://code.claude.com/docs/en/setup) et connecte-le à ton compte Claude.
-2. Télécharge [Classeur](https://github.com/Nastyyyyyyyyy/classeur-maj/releases/latest/download/Classeur-Installation.exe) et ouvre le fichier. L’installation se fait toute seule.
+2. Télécharge [Classeur](https://github.com/itsKobzzz/Classeur-Claude-CLI/releases/latest/download/Classeur-Installation.exe) et ouvre le fichier. L’installation se fait toute seule.
 3. Clique sur « Nouveau Claude » et choisis un dossier.
 
 > [!NOTE]
