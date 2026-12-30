@@ -16,17 +16,15 @@
 Classeur range tes fenêtres Claude Code au même endroit. Chaque Claude a sa page, tu vois d’un coup d’œil qui travaille, qui a fini et qui attend ta réponse.
 
 <p align="center">
-  <a href="https://github.com/itsKobzzz/Classeur-Claude-CLI/blob/main/video/Classeur.mp4">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="images/film-fixe.webp">
-      <source type="image/avif" srcset="images/film.avif">
-      <img src="images/film-fixe.webp" width="100%" alt="La vidéo de présentation de Classeur">
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/film-fixe.webp">
+    <source type="image/avif" srcset="images/film.avif">
+    <img src="images/film-fixe.webp" width="100%" alt="La vidéo de présentation de Classeur">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/itsKobzzz/Classeur-Claude-CLI/blob/main/video/Classeur.mp4"><img src="images/regarder.svg" height="44" alt="Regarder avec le son"></a>
+  <a href="https://github.com/itsKobzzz/Classeur-Claude-CLI/raw/main/video/Classeur.mp4">Télécharger la vidéo avec le son</a> (9 Mo)
 </p>
 
 <img src="images/conversation.webp" width="100%" alt="Une conversation dans Classeur, avec les fichiers lus, les modifications et le code">
