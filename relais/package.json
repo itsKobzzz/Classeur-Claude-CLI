@@ -1,0 +1,10 @@
+{
+  "name": "classeur-relais",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Le relais du tableau partagé de Classeur",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "4.177.0" },
+  "cloudflare": { "bindings": { "SALLES": { "description": "Les tableaux partagés, chiffrés. Rien à changer ici." } } }
+}
